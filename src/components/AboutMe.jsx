@@ -34,8 +34,8 @@ export const AboutSection = () => {
                             </a>
 
                             <a
-                                href="/maimona_resume.pdf"
-                                download="Maimona-CV.pdf"
+                                href="/memona-resume.pdf"
+                                download="memona-resume.pdf"
                                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
                             >
                                 Download CV

@@ -7,7 +7,7 @@ const projects = [
         description: "A beautiful Movie Booking website Using React, TailwindCSS, Node, Express, MongoDB.",
         image: "/bookingmovie.png",
         tags: ["React", "TailwindCSS", "Mongodb", "Express", "Node"],
-        demoUrl: "#",
+        // demoUrl: "#",
         githubUrl: "#",
     },
     {
@@ -17,18 +17,51 @@ const projects = [
             "Real- time chat app enabling instant messaging using Socket.io with a responsive React interface.",
         image: "/chatapp.png",
         tags: ["React", "TailwindCSS", "Socket.io", "Nodejs", "Express", "Mongodb"],
-        demoUrl: "#",
-        githubUrl: "#",
+        // demoUrl: "#",
+        githubUrl: "https://github.com/Maimoona-123/Realtime-chatApp.git",
     },
     {
         id: 3,
-        title: "Food delivery App",
+        title: "Blood Bank Application",
         description:
-            "React Native based food ordering app with menu selection, cart, and smooth mobile experience.",
-        image: "/Mobileapp.jpeg",
-        tags: ["React Native"],
-        demoUrl: "#",
-        githubUrl: "#",
+            "ReactJs application for managing real time data, donor information, and blood inventory with Firebase and Redux.",
+        image: "/blood.png",
+        tags: ["React", "TailwindCSS", "Firebase", "Redux",],
+        // demoUrl: "#",
+        githubUrl: "https://github.com/Maimoona-123/blood-bank.git",
+    },
+
+    {
+        id: 4,
+        title: "Bridal E-Commerce",
+        description:
+            "Built a React.js Bridal E-commerce website enabling customers across Pakistan to browse dresses and place orders online",
+        image: "/birdal project.png",
+        tags: ["React", "TailwindCSS", "Firebase"],
+        // demoUrl: "#",
+        githubUrl: "https://github.com/Maimoona-123/Bridal-E-commerce.git",
+    },
+
+    {
+        id: 5,
+        title: "Education",
+        description:
+            "Built an online education platform where students can learn remotely, mentors conduct live classes, and Google Meet is integrated for virtual sessions.",
+        image: "/mentor.png",
+        tags: ["React", "TailwindCSS", "MongoDB", "Node.js", "Redux"],
+        // demoUrl: "#",
+        githubUrl: "https://github.com/Maimoona-123/Mentor-SkillBridge.git",
+    },
+
+    {
+        id: 5,
+        title: "GSAP cocktail",
+        description:
+            "Built an interactive cocktail website featuring 3D animations and smooth transitions using GSAP.",
+        image: "/juice.png",
+        tags: ["React", "TailwindCSS", "3D animation",],
+        // demoUrl: "#",
+        githubUrl: "https://github.com/Maimoona-123/gsap_cocktails.git",
     },
 ];
 
@@ -75,13 +108,13 @@ export const ProjectsSection = () => {
                                 </p>
                                 <div className="flex justify-between items-center">
                                     <div className="flex space-x-3">
-                                        <a
+                                        {/* <a
                                             href={project.demoUrl}
                                             target="_blank"
                                             className="text-foreground/80 hover:text-primary transition-colors duration-300"
                                         >
                                             <ExternalLink size={20} />
-                                        </a>
+                                        </a> */}
                                         <a
                                             href={project.githubUrl}
                                             target="_blank"
